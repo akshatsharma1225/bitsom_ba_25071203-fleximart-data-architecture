@@ -1,0 +1,3 @@
+Customers: 26 processed, 1 duplicates removed, 5 missing emails handled, 20 loaded
+Products: 20 processed, 0 duplicates removed, 3 missing prices handled, 17 loaded
+Sales: 41 processed, 1 duplicates removed, 5 missing IDs handled, 35 loaded
