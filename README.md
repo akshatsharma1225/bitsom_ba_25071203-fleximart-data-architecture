@@ -1,9 +1,9 @@
 # FlexiMart Data Architecture Project
 
-**Student Name:** [Your Name]
-**Student ID:** [Your ID]
-**Email:** [Your Email]
-**Date:** January 2, 2026
+**Student Name: Akshat Sharma**
+**Student ID: bitsom_ba_25071203** 
+**Email: 616akshatsharma@gmail.com** 
+**Date: January 05,2026**
 
 ## Project Overview
 This project implements a complete data pipeline for FlexiMart, an e-commerce company. It covers ETL processing, relational and NoSQL database design, and a data warehouse for analytics, enabling business insights from raw CSV data to advanced OLAP queries.
